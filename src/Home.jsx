@@ -7,7 +7,7 @@ export default function Home() {
         Machine Learning models with Python, Node.js and React. Learn more{" "}
         <a href="/about">about</a> me!
       </p>
-      <img src="public/me.jpeg" width="350"></img>
+      <img src="/me.jpeg" width="350"></img>
     </div>
   );
 }

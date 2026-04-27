@@ -15,7 +15,7 @@ export default function About() {
         at the Vrije Universiteit Amsterdam, with Deep Learning being my
         favourite subject. Now, I am living in Zurich since two years.
       </p>
-      <img src="public/vu.jpeg" width="300"></img>
+      <img src="/vu.jpeg" width="300"></img>
       <p>
         In my free time, I like to listen to music and dance. My favourite music
         genres are Dancehall and Brazilian Funk. This type of music gives me a
@@ -23,8 +23,8 @@ export default function About() {
         enjoy some wine at the lake!
       </p>
       <div style={{ display: "flex", justifyContent: "center" }}>
-        <img src="public/dance.jpeg" width="300"></img>
-        <img src="public/wine.jpeg" width="300"></img>
+        <img src="/dance.jpeg" width="300"></img>
+        <img src="/wine.jpeg" width="300"></img>
       </div>
     </div>
   );
